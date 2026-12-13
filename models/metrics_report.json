@@ -1,0 +1,29 @@
+{
+    "baseline": {
+        "mse": 54426331038.77,
+        "rmse": 233294.52,
+        "r2": -0.0018
+    },
+    "linear_regression": {
+        "mse": 6536125006.09,
+        "rmse": 80846.3,
+        "mae": 59958.21,
+        "r2": 0.8797
+    },
+    "valid_districts": [
+        "7 Makara",
+        "Boeung Keng Kang",
+        "Chamkarmon",
+        "Chbar Ampov",
+        "Chroy Changvar",
+        "Dangkao",
+        "Daun Penh",
+        "Kamboul",
+        "Meanchey",
+        "Por Senchey",
+        "Prek Pnov",
+        "Russey Keo",
+        "Sen Sok",
+        "Toul Kork"
+    ]
+}
